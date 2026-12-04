@@ -1,7 +1,7 @@
 # @Author: Ibrahim Bashir
 # @Date: 4 December 2026
 # @Version: 1.0.0
-# This script compares SIMPLE’s quality and uncertainty scores against a naive word-count baseline to measure how often SIMPLE catches dropped logical conditions and flags uncertain errors.
+# This script compares SIMPLE’s quality and uncertainty scores against a naïve word-count baseline to measure how often SIMPLE catches dropped logical conditions and flags uncertain errors.
 
 import json
 import sys
@@ -33,7 +33,7 @@ def load_test_cases(file_path: str) -> list[dict]:
 
 
 def evaluate_pairs(cases: list[dict], uncertainty_cutoff: float) -> None:
-    """Compare a naive length baseline against SIMPLE's quality and uncertainty scores."""
+    """Compare a naïve length baseline against SIMPLE's quality and uncertainty scores."""
     total = len(cases)
     baseline_correct = 0
     scored_count = 0
@@ -88,7 +88,7 @@ def evaluate_pairs(cases: list[dict], uncertainty_cutoff: float) -> None:
     print("SUMMARY METRICS")
     print("=" * 98)
     print(f"Total logic pairs in suite         : {total}")
-    print(f"Naive length baseline accuracy     : {baseline_correct}/{total} ({baseline_correct / total:.1%})")
+    print(f"Naïve length baseline accuracy     : {baseline_correct}/{total} ({baseline_correct / total:.1%})")
 
     if scored_count == 0:
         print("SIMPLE evaluation status           : 0/10 pairs scored yet.")
