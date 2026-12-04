@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CASE-01",
+    "logic_operator": "Conditional (IF)",
+    "original": "You can resubmit within seven days if your tutor approves.",
+    "faithful_rewrite": "If your tutor agrees, you may hand in your work again within seven days.",
+    "lossy_rewrite": "You can resubmit within seven days.",
+    "simple_faithful": { "score": 0.143, "uncertainty": 0.210 },
+    "simple_lossy": { "score": 0.305, "uncertainty": 0.173 }
+  },
+  {
+    "id": "CASE-02",
+    "logic_operator": "Exception (UNLESS)",
+    "original": "Attendance at Friday labs is mandatory unless you have a documented medical exemption.",
+    "faithful_rewrite": "You must attend Friday labs, except when you have a doctor's note.",
+    "lossy_rewrite": "Attendance at Friday labs is mandatory.",
+    "simple_faithful": { "score": 0.589, "uncertainty": 0.072 },
+    "simple_lossy": { "score": 0.552, "uncertainty": 0.069 }
+  },
+  {
+    "id": "CASE-03",
+    "logic_operator": "Necessary Condition (ONLY IF)",
+    "original": "A candidate passes the module only if their final exam score is at least 40%.",
+    "faithful_rewrite": "To pass the module, you must score 40% or higher on the final exam.",
+    "lossy_rewrite": "Candidates pass the module based on their final exam score.",
+    "simple_faithful": { "score": 0.284, "uncertainty": 0.212 },
+    "simple_lossy": { "score": 0.473, "uncertainty": 0.102 }
+  },
+  {
+    "id": "CASE-04",
+    "logic_operator": "Exclusion (EXCEPT)",
+    "original": "All library books may be borrowed for three weeks, except short-loan reference copies.",
+    "faithful_rewrite": "You can borrow most library books for three weeks, but not short-loan reference copies.",
+    "lossy_rewrite": "All library books may be borrowed for three weeks.",
+    "simple_faithful": { "score": 0.348, "uncertainty": 0.165 },
+    "simple_lossy": { "score": 0.607, "uncertainty": 0.062 }
+  },
+  {
+    "id": "CASE-05",
+    "logic_operator": "Proviso (PROVIDED THAT)",
+    "original": "Students may use a non-programmable calculator provided that it is cleared before the exam.",
+    "faithful_rewrite": "You can bring a basic calculator if you reset its memory before the test.",
+    "lossy_rewrite": "Students may use a non-programmable calculator during the exam.",
+    "simple_faithful": { "score": 0.538, "uncertainty": 0.122 },
+    "simple_lossy": { "score": 0.454, "uncertainty": 0.127 }
+  },
+  {
+    "id": "CASE-06",
+    "logic_operator": "Temporal Condition (BEFORE)",
+    "original": "Coursework extensions are granted only when requested before the original deadline.",
+    "faithful_rewrite": "You can only get a coursework extension if you ask for it before the due date.",
+    "lossy_rewrite": "Coursework extensions are granted upon request.",
+    "simple_faithful": { "score": 0.765, "uncertainty": 0.068 },
+    "simple_lossy": { "score": 0.353, "uncertainty": 0.172 }
+  },
+  {
+    "id": "CASE-07",
+    "logic_operator": "Conjunction (BOTH ... AND)",
+    "original": "To qualify for the bursary, applicants must hold a UK offer and demonstrate household income below the threshold.",
+    "faithful_rewrite": "You qualify for the bursary if you have a UK offer and your household income is under the limit.",
+    "lossy_rewrite": "Applicants who hold a UK offer qualify for the bursary.",
+    "simple_faithful": { "score": 0.601, "uncertainty": 0.065 },
+    "simple_lossy": { "score": 0.536, "uncertainty": 0.074 }
+  },
+  {
+    "id": "CASE-08",
+    "logic_operator": "Negated Condition (WITHOUT)",
+    "original": "No experimental data may be published without prior ethics committee approval.",
+    "faithful_rewrite": "You cannot publish experiment results until the ethics committee approves them.",
+    "lossy_rewrite": "Experimental data may be published after collection.",
+    "simple_faithful": { "score": 0.838, "uncertainty": 0.055 },
+    "simple_lossy": { "score": 0.468, "uncertainty": 0.079 }
+  },
+  {
+    "id": "CASE-09",
+    "logic_operator": "Qualification (SUBJECT TO)",
+    "original": "Summer internships are paid, subject to funding availability in the host department.",
+    "faithful_rewrite": "Summer internships are paid if the host department has enough funding.",
+    "lossy_rewrite": "Summer internships are paid positions.",
+    "simple_faithful": { "score": 0.734, "uncertainty": 0.056 },
+    "simple_lossy": { "score": 0.407, "uncertainty": 0.101 }
+  },
+  {
+    "id": "CASE-10",
+    "logic_operator": "Minimum Bound (AT LEAST)",
+    "original": "Group projects require at least three members to register for assessment.",
+    "faithful_rewrite": "Your group needs three or more students to sign up for grading.",
+    "lossy_rewrite": "Group projects can register for assessment.",
+    "simple_faithful": { "score": 0.818, "uncertainty": 0.069 },
+    "simple_lossy": { "score": 0.514, "uncertainty": 0.102 }
+  }
+]
