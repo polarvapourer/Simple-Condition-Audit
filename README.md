@@ -42,7 +42,7 @@ Surface readability metrics (such as word count) reward shorter sentences even w
 
 ### Summary Metrics
 
-* **Naive word-count baseline accuracy:** `0/10 (0.0%)`
+* **Naïve word-count baseline accuracy:** `0/10 (0.0%)`
 * **SIMPLE raw preference accuracy:** `7/10 (70.0%)`
 * **Condition-dropping errors:** `3/10`
   * **Caught by uncertainty gate ($\sigma > 0.17$):** `2/3` (`CASE-01`, `CASE-03`)
