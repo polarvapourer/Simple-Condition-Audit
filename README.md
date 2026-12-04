@@ -55,6 +55,13 @@ Surface readability metrics (such as word count) reward shorter sentences even w
 
 ---
 
+## Download
+
+* [Download SimpleConditionAudit.exe](https://github.com/polarvapourer/Simple-Condition-Audit/releases/download/v1.0.0/SimpleConditionAudit.exe)
+* [View the latest release](https://github.com/polarvapourer/Simple-Condition-Audit/releases/latest)
+
+---
+
 ## How to Run
 
 Requires **Python 3.10+** (uses only the Python standard library—no external packages required):
